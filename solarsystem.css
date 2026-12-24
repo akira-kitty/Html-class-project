@@ -1,0 +1,13 @@
+body {
+    background-color: darkblue;
+    text-align: center;
+}
+
+.Sun {
+    width: 120px;
+    height: 120px;
+    background-color: orange;
+    border-radius: 100px;
+    box-shadow: 0px 0px 15px darkorange;
+    margin-left: 150px;
+}
