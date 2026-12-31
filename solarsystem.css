@@ -11,11 +11,22 @@ body {
     box-shadow: 0px 0px 15px darkorange;
     margin-left: 150px;
 }
-.Earth{
+
+.Earth {
     width: 100px;
     height: 100px;
-    background-color:cornflowerblue;
+    background-color: cornflowerblue;
     border-radius: 100px;
     box-shadow: 0px 0px 15px blue;
     margin-left: 160px;
+}
+
+.Earth:hover {
+    transform: scale(1.1);
+    transition: 1s;
+}
+
+h2:hover {
+    transition: 2s;
+    transform: rotate(360deg);
 }
